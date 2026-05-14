@@ -1,0 +1,35 @@
+{
+	"nodes":[
+		{"id":"e3d2417fd3e5780a","type":"text","text":"Прототип MESH-сети","x":-100,"y":-660,"width":250,"height":60},
+		{"id":"84ff92e18dd95600","type":"text","text":"Проект по MESH-сети","x":-100,"y":-1220,"width":250,"height":60},
+		{"id":"29fc8eacfdb3dd18","type":"text","text":"Что надо сделать?","x":-100,"y":-800,"width":250,"height":60},
+		{"id":"0323d32372d3250f","type":"text","text":"Прототип дрона","x":-420,"y":-720,"width":250,"height":60},
+		{"id":"fced6267c13acb86","type":"text","text":"LLM для управления дроном","x":260,"y":-720,"width":250,"height":60},
+		{"id":"0422694ab5272f98","type":"text","text":"Работа MESH-сети","x":-1700,"y":-590,"width":250,"height":60},
+		{"id":"ffa5af05cacc5080","type":"text","text":"Работа LLM","x":-980,"y":-590,"width":250,"height":60},
+		{"id":"af1124975803928c","type":"text","text":"Работа дрона","x":-1360,"y":-500,"width":250,"height":60},
+		{"id":"aea7a9ef8509d2d7","type":"text","text":"Применение","x":1000,"y":-1060,"width":250,"height":60},
+		{"id":"3c3240a0289fb86b","type":"text","text":"Цель","x":420,"y":-1060,"width":250,"height":60},
+		{"id":"fde5a958eb29f1af","type":"text","text":"Список литературы","x":980,"y":-580,"width":250,"height":60},
+		{"id":"0ffbc986b824ec4f","type":"text","text":"Описать принцип работы","x":-1360,"y":-690,"width":250,"height":60},
+		{"id":"289ee04d85193a35","type":"text","text":"Сформулировать задачи","x":-700,"y":-1060,"width":250,"height":60},
+		{"id":"96b2adaf6c529016","type":"text","text":"Сделать презентацию","x":-1235,"y":-1060,"width":250,"height":60},
+		{"id":"4981f0d8d555c437","x":-420,"y":-580,"width":250,"height":60,"type":"text","text":"Сделать удобное управление"}
+	],
+	"edges":[
+		{"id":"d87c0fbae8407a6b","fromNode":"29fc8eacfdb3dd18","fromSide":"bottom","toNode":"e3d2417fd3e5780a","toSide":"top"},
+		{"id":"6d40fba837ccf7d3","fromNode":"84ff92e18dd95600","fromSide":"bottom","toNode":"29fc8eacfdb3dd18","toSide":"top"},
+		{"id":"70c826bb868daece","fromNode":"84ff92e18dd95600","fromSide":"right","toNode":"aea7a9ef8509d2d7","toSide":"top"},
+		{"id":"c8ba0cdbfff8f321","fromNode":"29fc8eacfdb3dd18","fromSide":"left","toNode":"0323d32372d3250f","toSide":"top"},
+		{"id":"29aeb1d6f48a9c9b","fromNode":"29fc8eacfdb3dd18","fromSide":"right","toNode":"fced6267c13acb86","toSide":"top"},
+		{"id":"70fbf37e43aee3a4","fromNode":"29fc8eacfdb3dd18","fromSide":"top","toNode":"0ffbc986b824ec4f","toSide":"right"},
+		{"id":"75a2ecb03681075f","fromNode":"0ffbc986b824ec4f","fromSide":"bottom","toNode":"af1124975803928c","toSide":"top"},
+		{"id":"556fe5f44ed78962","fromNode":"0ffbc986b824ec4f","fromSide":"right","toNode":"ffa5af05cacc5080","toSide":"top"},
+		{"id":"35b6d06ff666796e","fromNode":"0ffbc986b824ec4f","fromSide":"left","toNode":"0422694ab5272f98","toSide":"top"},
+		{"id":"c65895656eed3917","fromNode":"84ff92e18dd95600","fromSide":"right","toNode":"3c3240a0289fb86b","toSide":"top"},
+		{"id":"0da38bbdb36057d1","fromNode":"29fc8eacfdb3dd18","fromSide":"right","toNode":"fde5a958eb29f1af","toSide":"top"},
+		{"id":"69819d51da2e2e13","fromNode":"84ff92e18dd95600","fromSide":"left","toNode":"289ee04d85193a35","toSide":"top"},
+		{"id":"a30566fe3fc90f3e","fromNode":"84ff92e18dd95600","fromSide":"left","toNode":"96b2adaf6c529016","toSide":"top"},
+		{"id":"d67f4b8ea9abe4a3","fromNode":"0323d32372d3250f","fromSide":"bottom","toNode":"4981f0d8d555c437","toSide":"top"}
+	]
+}
